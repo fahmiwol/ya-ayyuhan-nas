@@ -2,138 +2,24 @@
   "schema": "lab-hati-hati-v1",
   "note": "Antrean hati-hati: ayat yang TIDAK dikerjakan batch murah karena rawan tanzih, ghaib, atau fiqih. Tidak dibuang dan tidak dilewati diam-diam. Jalur: penulis opus/high, G2 dengan butir tanzih+ghaib wajib (FUNGSI-gerbang-tinjauan-kajian § Jalur hati-hati), G3 Fahmi per kajian, tidak pernah terbit otomatis. Status 'tunda' = ditunda, 'lewati-lensa' = Fahmi memutuskan tidak dikaji dengan lensa rekayasa.",
   "items": [
-    {
-      "ref": "3:181",
-      "kategori": "tanzih",
-      "alasan": "ayat memuat ucapan buruk tentang Allah ('Allah miskin'); sangat mudah tergelincir ke analogi tentang Allah",
-      "status": "tunda",
-      "dari": "batch10 13 Nov 2026"
-    },
-    {
-      "ref": "5:110",
-      "kategori": "ghaib",
-      "alasan": "mukjizat Nabi Isa; analogi rekayasa mudah terbaca mengecilkan mukjizat",
-      "status": "tunda",
-      "dari": "batch10 13 Nov 2026"
-    },
-    {
-      "ref": "6:59",
-      "kategori": "tanzih",
-      "alasan": "Sifat Ilmu Allah (kunci-kunci yang ghaib); godaan menyamakan dengan basis data/pemantauan",
-      "status": "tunda",
-      "dari": "batch10 13 Nov 2026"
-    },
-    {
-      "ref": "29:41",
-      "kategori": "tanzih",
-      "alasan": "perumpamaan rumah laba-laba dalam konteks kecaman syirik; berguna (struktur rapuh) bila konteks ditulis jujur",
-      "status": "tunda",
-      "dari": "batch10 13 Nov 2026"
-    },
-    {
-      "ref": "7:31",
-      "kategori": "fiqih",
-      "alasan": "dekat hukum pakaian/aurat; 'jangan berlebihan' bisa dibaca sebagai batas sumber daya tanpa menetapkan hukum",
-      "status": "tunda",
-      "dari": "batch10 13 Nov 2026"
-    },
-    {
-      "ref": "2:36",
-      "kategori": "ghaib",
-      "alasan": "pokok ayat setan menggelincirkan Adam dan istrinya dari surga; perkara ghaib, hanya boleh deskriptif dari tafsir",
-      "status": "tunda",
-      "dari": "tugas pagi 13 Nov 2026"
-    },
-    {
-      "ref": "4:18",
-      "kategori": "fiqih",
-      "alasan": "pokok ayat syarat diterimanya taubat oleh Allah saat ajal dan siksa bagi yang mati dalam kekafiran; menyentuh perbuatan Allah dan akhirat",
-      "status": "tunda",
-      "dari": "tugas pagi 13 Nov 2026"
-    },
-    {
-      "ref": "6:2",
-      "kategori": "tanzih",
-      "alasan": "pokok ayat perbuatan Allah menciptakan dari tanah dan ajal yang hanya ada di sisi-Nya; godaan menyamakan dengan penjadwal/timer",
-      "status": "tunda",
-      "dari": "tugas pagi 13 Nov 2026"
-    },
-    {
-      "ref": "6:65",
-      "kategori": "tanzih",
-      "alasan": "pokok ayat kuasa Allah mengirim azab dari atas dan bawah; analogi rekayasa mudah terbaca sebagai model perbuatan-Nya",
-      "status": "tunda",
-      "dari": "tugas pagi 13 Nov 2026"
-    },
-    {
-      "ref": "10:49",
-      "kategori": "tanzih",
-      "alasan": "pokok ayat kehendak Allah atas manfaat/mudarat dan ajal tiap umat yang tidak bisa dimajukan atau diundur; godaan menyamakan ketetapan-Nya dengan tenggat/penjadwal",
-      "status": "tunda",
-      "dari": "tugas pagi 16 Nov 2026"
-    },
-    {
-      "ref": "11:8",
-      "kategori": "tanzih",
-      "alasan": "pokok ayat perbuatan Allah menunda azab sampai waktu yang ditentukan lalu azab meliputi mereka; analogi penundaan/antrean mudah terbaca sebagai model perbuatan-Nya",
-      "status": "tunda",
-      "dari": "tugas pagi 16 Nov 2026"
-    },
-    {
-      "ref": "13:2",
-      "kategori": "tanzih",
-      "alasan": "pokok ayat perbuatan Allah meninggikan langit, istiwa di atas Arasy, menundukkan matahari dan bulan, mengatur urusan; ayat sifat, tidak boleh dianalogikan",
-      "status": "tunda",
-      "dari": "tugas pagi 16 Nov 2026"
-    },
-    {
-      "ref": "14:10",
-      "kategori": "tanzih",
-      "alasan": "bagian yang masuk tema waktu adalah perbuatan Allah menyeru untuk mengampuni dan menangguhkan sampai masa yang ditentukan; analogi penangguhan/tenggat mudah terbaca sebagai model perbuatan-Nya",
-      "status": "tunda",
-      "dari": "tugas pagi 17 Nov 2026"
-    },
-    {
-      "ref": "16:61",
-      "kategori": "tanzih",
-      "alasan": "pokok ayat perbuatan Allah menangguhkan hukuman sampai waktu yang ditentukan; analogi tenggat/penundaan mudah terbaca sebagai model perbuatan-Nya",
-      "status": "tunda",
-      "dari": "tugas pagi 6 Des 2026"
-    },
-    {
-      "ref": "20:129",
-      "kategori": "tanzih",
-      "alasan": "pokok ayat ketetapan Allah yang terdahulu dan ajal yang menahan azab; ketetapan-Nya mudah disamakan dengan tenggat/penjadwal",
-      "status": "tunda",
-      "dari": "tugas pagi 6 Des 2026"
-    },
-    {
-      "ref": "22:33",
-      "kategori": "fiqih",
-      "alasan": "ayat hukum hewan hadyu: manfaatnya sampai waktu tertentu dan tempat penyembelihan di Baitul Atiq",
-      "status": "tunda",
-      "dari": "tugas pagi 6 Des 2026"
-    },
-    {
-      "ref": "25:62",
-      "kategori": "tanzih",
-      "alasan": "pokok ayat perbuatan Allah menjadikan malam dan siang silih berganti; godaan menyamakan dengan penjadwal/osilator (sejalan dengan 13:2)",
-      "status": "tunda",
-      "dari": "tugas pagi 6 Des 2026"
-    },
-    {
-      "ref": "31:29",
-      "kategori": "tanzih",
-      "alasan": "pokok ayat perbuatan Allah memasukkan malam ke siang dan menundukkan matahari dan bulan sampai waktu yang ditentukan; ayat sifat/perbuatan, sejalan dengan 13:2",
-      "status": "tunda",
-      "dari": "tugas pagi 6 Des 2026"
-    },
-    {
-      "ref": "35:13",
-      "kategori": "tanzih",
-      "alasan": "pokok ayat perbuatan Allah memasukkan malam ke siang dan menundukkan matahari dan bulan menurut waktu yang ditentukan; sejalan dengan 31:29 dan 13:2",
-      "status": "tunda",
-      "dari": "tugas pagi 7 Des 2026"
-    }
+    { "ref": "3:181", "kategori": "tanzih", "alasan": "ayat memuat ucapan buruk tentang Allah ('Allah miskin'); sangat mudah tergelincir ke analogi tentang Allah", "status": "tunda", "dari": "batch10 13 Nov 2026" },
+    { "ref": "5:110", "kategori": "ghaib", "alasan": "mukjizat Nabi Isa; analogi rekayasa mudah terbaca mengecilkan mukjizat", "status": "tunda", "dari": "batch10 13 Nov 2026" },
+    { "ref": "6:59", "kategori": "tanzih", "alasan": "Sifat Ilmu Allah (kunci-kunci yang ghaib); godaan menyamakan dengan basis data/pemantauan", "status": "tunda", "dari": "batch10 13 Nov 2026" },
+    { "ref": "29:41", "kategori": "tanzih", "alasan": "perumpamaan rumah laba-laba dalam konteks kecaman syirik; berguna (struktur rapuh) bila konteks ditulis jujur", "status": "tunda", "dari": "batch10 13 Nov 2026" },
+    { "ref": "7:31", "kategori": "fiqih", "alasan": "dekat hukum pakaian/aurat; 'jangan berlebihan' bisa dibaca sebagai batas sumber daya tanpa menetapkan hukum", "status": "tunda", "dari": "batch10 13 Nov 2026" },
+    { "ref": "2:36", "kategori": "ghaib", "alasan": "pokok ayat setan menggelincirkan Adam dan istrinya dari surga; perkara ghaib, hanya boleh deskriptif dari tafsir", "status": "tunda", "dari": "tugas pagi 13 Nov 2026" },
+    { "ref": "4:18", "kategori": "fiqih", "alasan": "pokok ayat syarat diterimanya taubat oleh Allah saat ajal dan siksa bagi yang mati dalam kekafiran; menyentuh perbuatan Allah dan akhirat", "status": "tunda", "dari": "tugas pagi 13 Nov 2026" },
+    { "ref": "6:2", "kategori": "tanzih", "alasan": "pokok ayat perbuatan Allah menciptakan dari tanah dan ajal yang hanya ada di sisi-Nya; godaan menyamakan dengan penjadwal/timer", "status": "tunda", "dari": "tugas pagi 13 Nov 2026" },
+    { "ref": "6:65", "kategori": "tanzih", "alasan": "pokok ayat kuasa Allah mengirim azab dari atas dan bawah; analogi rekayasa mudah terbaca sebagai model perbuatan-Nya", "status": "tunda", "dari": "tugas pagi 13 Nov 2026" },
+    { "ref": "10:49", "kategori": "tanzih", "alasan": "pokok ayat kehendak Allah atas manfaat/mudarat dan ajal tiap umat yang tidak bisa dimajukan atau diundur; godaan menyamakan ketetapan-Nya dengan tenggat/penjadwal", "status": "tunda", "dari": "tugas pagi 16 Nov 2026" },
+    { "ref": "11:8", "kategori": "tanzih", "alasan": "pokok ayat perbuatan Allah menunda azab sampai waktu yang ditentukan lalu azab meliputi mereka; analogi penundaan/antrean mudah terbaca sebagai model perbuatan-Nya", "status": "tunda", "dari": "tugas pagi 16 Nov 2026" },
+    { "ref": "13:2", "kategori": "tanzih", "alasan": "pokok ayat perbuatan Allah meninggikan langit, istiwa di atas Arasy, menundukkan matahari dan bulan, mengatur urusan; ayat sifat, tidak boleh dianalogikan", "status": "tunda", "dari": "tugas pagi 16 Nov 2026" },
+    { "ref": "14:10", "kategori": "tanzih", "alasan": "bagian yang masuk tema waktu adalah perbuatan Allah menyeru untuk mengampuni dan menangguhkan sampai masa yang ditentukan; analogi penangguhan/tenggat mudah terbaca sebagai model perbuatan-Nya", "status": "tunda", "dari": "tugas pagi 17 Nov 2026" },
+    { "ref": "16:61", "kategori": "tanzih", "alasan": "pokok ayat perbuatan Allah menangguhkan hukuman sampai waktu yang ditentukan; analogi tenggat/penundaan mudah terbaca sebagai model perbuatan-Nya", "status": "tunda", "dari": "tugas pagi 6 Des 2026" },
+    { "ref": "20:129", "kategori": "tanzih", "alasan": "pokok ayat ketetapan Allah yang terdahulu dan ajal yang menahan azab; ketetapan-Nya mudah disamakan dengan tenggat/penjadwal", "status": "tunda", "dari": "tugas pagi 6 Des 2026" },
+    { "ref": "22:33", "kategori": "fiqih", "alasan": "ayat hukum hewan hadyu: manfaatnya sampai waktu tertentu dan tempat penyembelihan di Baitul Atiq", "status": "tunda", "dari": "tugas pagi 6 Des 2026" },
+    { "ref": "25:62", "kategori": "tanzih", "alasan": "pokok ayat perbuatan Allah menjadikan malam dan siang silih berganti; godaan menyamakan dengan penjadwal/osilator (sejalan dengan 13:2)", "status": "tunda", "dari": "tugas pagi 6 Des 2026" },
+    { "ref": "31:29", "kategori": "tanzih", "alasan": "pokok ayat perbuatan Allah memasukkan malam ke siang dan menundukkan matahari dan bulan sampai waktu yang ditentukan; ayat sifat/perbuatan, sejalan dengan 13:2", "status": "tunda", "dari": "tugas pagi 6 Des 2026" },
+    { "ref": "35:13", "kategori": "tanzih", "alasan": "pokok ayat perbuatan Allah memasukkan malam ke siang dan menundukkan matahari dan bulan menurut waktu yang ditentukan; sejalan dengan 31:29 dan 13:2", "status": "tunda", "dari": "tugas pagi 7 Des 2026" }
   ]
 }
